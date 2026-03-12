@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey 👋 I'm Ashish Saini!
 
-<!--
-**ashishsainiu2/ashishsainiu2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me 🚀
 
-Here are some ideas to get you started:
+🎓 Data Engineering at Expedia  
+👨‍💻 Passionate about Data Engineering, Big Data & Distributed Systems  
+🧠 Learning Data Structures & Algorithms  
+🚀 Love building scalable data pipelines  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Skills 💻
+
+- Python
+- PySpark
+- Scala
+- Java
+- Kafka
+- Spark
+- SQL
+
+---
+
+## Connect With Me 🌐
+
+- LinkedIn: https://www.linkedin.com/in/ashishsainiu2/
+  
